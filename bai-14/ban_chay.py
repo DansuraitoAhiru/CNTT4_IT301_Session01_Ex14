@@ -74,7 +74,7 @@ if __name__ == "__main__":
     print(top_message([], 3))
     print("Thứ tự gốc giữ nguyên:", [s["code"] for s in sales])
 
-time_v1 = timeit.timeit(lambda: top_k_v1(sales, 3000), number=100)  # number là số lần đoạn code được chạy lặp lại khi đo thời gian bằng timeit
-time_v2 = timeit.timeit(lambda: top_k_v2(sales, 3000), number=100)  # Chạy nhiều lần giúp kết quả đo ổn định và đáng tin cậy hơn
-print("Thời gian cách 1:", time_v1)
-print("Thời gian cách 2:", time_v2)
+# time_v1 = timeit.timeit(lambda: top_k_v1(sales, 3000), number=100)  # number là số lần đoạn code được chạy lặp lại khi đo thời gian bằng timeit
+# time_v2 = timeit.timeit(lambda: top_k_v2(sales, 3000), number=100)  # Chạy nhiều lần giúp kết quả đo ổn định và đáng tin cậy hơn
+# print("Thời gian cách 1:", time_v1)
+# print("Thời gian cách 2:", time_v2)

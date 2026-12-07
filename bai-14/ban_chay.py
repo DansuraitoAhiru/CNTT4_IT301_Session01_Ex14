@@ -1,5 +1,6 @@
 """Bảng xếp hạng sản phẩm bán chạy của gian hàng Shopee."""
 
+import timeit
 
 def top_k_v1(sales, k):
     """Giải pháp thứ nhất của bạn. Trả về list k bộ (mã, số lượng bán) bán chạy nhất (xem đề, mục 2.1)."""
@@ -28,7 +29,7 @@ def top_k_v2(sales, k):
         while left < right:
             mid = (left+right) // 2
 
-            if item["sold"] <= top[mid][1]: # chỗ nì dễ nhầm item là dict ruy cập bằng key: item["sold"], result là List chứa tuple truy cập bằng index: result[mid][1], và mình đang xếp giảm dần, nên phải dùng <= mới xét đằng sau, trời ơi
+            if item["sold"] <= top[mid][1]: # chỗ nì dễ nhầm item là dict ruy cập bằng key: item["sold"], result là List chứa tuple truy cập bằng index: result[mid][1]
                 left = mid + 1
             else:
                 right = mid
@@ -72,3 +73,8 @@ if __name__ == "__main__":
     print(top_message(sales, 0))
     print(top_message([], 3))
     print("Thứ tự gốc giữ nguyên:", [s["code"] for s in sales])
+
+time_v1 = timeit.timeit(lambda: top_k_v1(sales, 3000), number=100)  # number là số lần đoạn code được chạy lặp lại khi đo thời gian bằng timeit
+time_v2 = timeit.timeit(lambda: top_k_v2(sales, 3000), number=100)  # Chạy nhiều lần giúp kết quả đo ổn định và đáng tin cậy hơn
+print("Thời gian cách 1:", time_v1)
+print("Thời gian cách 2:", time_v2)

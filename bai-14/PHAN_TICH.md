@@ -61,11 +61,39 @@ Hàm top_k_v2(sales, k):
 
 | **n** | **k** | **Giải pháp 1 (giây)** | **Giải pháp 2 (giây)** |
 | ---: | ---: | ---: | ---: |
-| 200.000 | 3 | Điền kết quả chạy thực tế | Điền kết quả chạy thực tế |
-| 200.000 | 100 | Điền kết quả chạy thực tế | Điền kết quả chạy thực tế |
-| 200.000 | 2.000 | Điền kết quả chạy thực tế | Điền kết quả chạy thực tế |
+| 6 | 3 | 0.00013550000221584924 | 0.00022009999884176068 |
+| 6 | 100 | 0.00016030000188038684 | 0.00022670000180369243 |
+| 6 | 3.000 | 0.00026900000011664815 | 0.0002069000001938548 |
 
-**Phiên bản Python và máy đo:** Điền sau khi chạy thử trên máy của bạn.
+**Phiên bản Python và máy đo:** Ver Python 3.14.5
+Máy đo: Host Name:                 MSI
+OS Name:                   Microsoft Windows 11 Home Single Language
+OS Version:                10.0.22631 N/A Build 22631
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          PC
+Registered Organization:   
+Product ID:                00356-24678-27041-AAOEM
+Original Install Date:     25/07/2024, 2:51:30 CH
+System Boot Time:          07/12/2026, 12:46:44 CH
+System Manufacturer:       Micro-Star International Co., Ltd.
+System Model:              Thin GF63 12VE
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 154 Stepping 3 GenuineIntel ~2000 Mhz
+BIOS Version:              American Megatrends International, LLC. E16R8IMS.10B, 24/05/2023
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             en-us;English (United States)
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC+07:00) Bangkok, Hanoi, Jakarta
+Total Physical Memory:     16.085 MB
+Available Physical Memory: 4.177 MB
+Virtual Memory: Max Size:  25.813 MB
+Virtual Memory: Available: 7.500 MB
+Virtual Memory: In Use:    18.313 MB
 
 ## 5. So sánh
 
@@ -78,6 +106,7 @@ Hàm top_k_v2(sales, k):
 | Phù hợp với bối cảnh | Phù hợp khi cần xem toàn bộ bảng xếp hạng hoặc k quá lớn | Phù hợp khi thường chỉ xem top nhỏ như 3 5 10 và muốn tiết kiệm bộ nhớ |
 
 **Giải pháp được chọn và lý do:**
+Giải pháp 1 là chân ái, code ngắn gọn, dễ hiểu hơn, dù k càng lớn thì càng chậm nma nó đỡ rối hơn giải pháp nhiều
 
 ## 6. Chạy tay
 

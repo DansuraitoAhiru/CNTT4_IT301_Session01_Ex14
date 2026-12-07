@@ -28,7 +28,7 @@ def top_k_v2(sales, k):
         while left < right:
             mid = (left+right) // 2
 
-            if item["sold"] >= top[mid][1]: # chỗ nì dễ nhầm item là dict ruy cập bằng key: item["sold"], result là List chứa tuple truy cập bằng index: result[mid][1]
+            if item["sold"] <= top[mid][1]: # chỗ nì dễ nhầm item là dict ruy cập bằng key: item["sold"], result là List chứa tuple truy cập bằng index: result[mid][1]
                 left = mid + 1
             else:
                 right = mid
